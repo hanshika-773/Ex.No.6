@@ -1,7 +1,6 @@
 # Ex.No.6 – AI-Assisted Programming and Debugging
 
-**Date:**
-**Register No.:**
+**Register No.: 212223240046**
 
 ---
 
